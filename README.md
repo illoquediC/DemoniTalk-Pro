@@ -1,30 +1,45 @@
-# 👑 DemoniTalk Pro  ![Kotlin](https://img.shields.io/badge/Kotlin-181717?style=icon&logo=kotlin&logoColor=C81AEE) ![Flutter](https://img.shields.io/badge/Flutter-181717?style=icon&logo=flutter&logoColor=70B9EC) ![Rust](https://img.shields.io/badge/Rust-181717?style=icon&logo=rust&logoColor=FF6000) <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin"><a href="https://flutter.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="30" alt="Flutter" ><a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="30" alt="Rust" ></a>
+# 👑 DemoniTalk Pro  ![Kotlin](https://img.shields.io/badge/Kotlin-181717?style=icon&logo=kotlin&logoColor=C81AEE) ![Flutter](https://img.shields.io/badge/Flutter-181717?style=icon&logo=flutter&logoColor=70B9EC) ![Rust](https://img.shields.io/badge/Rust-181717?style=icon&logo=rust&logoColor=FF6000) <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="25" alt="Kotlin"><a href="https://flutter.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="25" alt="Flutter" ><a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="25" alt="Rust" ></a>
 
 <a href="https://github.com/Jaypsmall/DemoniTalk-Pro/releases/download/Rust/DemoniTalk_Pro_v2.0.2.apk">
-    <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_PRO_v2.0.2_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
+    <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_PRO_v2.0.2_APK-181717?style=flat&logo=android&logoColor=00FF66" alt="Descargar APK">
   </a>
-<a href="https://github.com/Jaypsmall/DemoniTalk-Pro/releases/download/Rust/DemoniTalk_Pro_v2.0.9.apk">
-    <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_PRO_v2.0.9_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
-  </a>
-
 <a href="https://github.com/Jaypsmall/DemoniTalk-Pro/releases/download/Rust/DemoniTalk_Pro_v2.0.3.apk">
-    <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_PRO_v2.0.3_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
+    <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_PRO_v2.0.3_APK-181717?style=flat&logo=android&logoColor=00FF66" alt="Descargar APK">
+  </a>
+<a href="https://github.com/Jaypsmall/DemoniTalk-Pro/releases/download/Rust/DemoniTalk_Pro_v2.0.4.apk">
+    <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_PRO_v2.0.4_APK-181717?style=icon&logo=android&logoColor=00FF66" alt="Descargar APK">
+  </a>
+<a href="https://github.com/Jaypsmall/DemoniTalk-Pro/releases/download/Rust/DemoniTalk_Pro_v3.0.2.apk">
+    <img src="https://img.shields.io/badge/📥_DESCARGAR_DEMONITALK_PRO_v2.0.999_APK-181717?style=icon&logo=android&logoColor=00FF66" alt="Descargar APK">
+  </a>
+<a href="https://github.com/Jaypsmall/DemoniTalk-Pro/releases/download/Rust/DemoniTalk_Pro_v3.0.55.beta.apk">
+    <img src="https://img.shields.io/badge/📥_DEMONITALK_PRO_v3.0.55.beta_APK-181717?style=for-the-badge&logo=android&logoColor=00FF66" alt="Descargar APK">
   </a>
 
 ¡La versión más potente de **DemoniTalk Pro** reconstruida con **Flutter**, **Kotlin** y **Rust Native Engine**!
 
 <p align="center">
-  <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="50" alt="Kotlin" /></a> &nbsp;&nbsp; 
+  <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="50" alt="Kotlin" /></a> &nbsp;&nbsp;
   <a href="https://flutter.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="50" alt="Flutter" /></a> &nbsp;&nbsp;
   <a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="50" alt="Rust" /></a>
 </p>
 
+<p>
+  <a href="https://github.com/Jaypsmall/DemoniTalk-Pro/issues/new">
+    <img src="https://img.shields.io/badge/🐛_Reportar_fallo_/_Sugerir-1F2937?style=icon&logo=github&logoColor=FF6000" alt="Reportar fallo o sugerir">
+  </a>
+  <a href="https://github.com/Jaypsmall/DemoniTalk-Pro/discussions">
+    <img src="https://img.shields.io/badge/💬_Discussions-Feedback_y_PRs-111827?style=flat&logo=githubdiscussions&logoColor=yellow" alt="Discussions">
+  </a>
+</p>
+
+> **💬 Feedback y aportes:** 100% gratis y sin anuncios. Si la pruebas en tu laboratorio o revisas el código, deja un reporte en **Issues**, abre un hilo en **Discussions** o envía un **Pull Request** indicando dispositivo, versión de Android y contexto de prueba
 ---
 
 ## 🚀 Arquitectura del Proyecto
 
 ```
-demonitalk_pro/
+demoni_pro/
 ├── lib/                             # Interfaz de Usuario e integración Flutter
 │   └── main.dart                    # UI, Control de Ajustes, Importación/Exportación
 ├── native/
@@ -47,7 +62,7 @@ demonitalk_pro/
 
 ---
 
-## <a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="40" alt="Rust" /></a> Rust Native Engine (`demoni_engine`) <a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="40" alt="Rust" /></a> 
+## <a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="30" alt="Rust" /></a> Rust Native Engine (`demoni_engine`) <a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="30" alt="Rust" /></a> 
 
 El motor nativo escrito en **Rust** proporciona procesamiento de voz y coincidencia de comandos con latencia inferior a 1 ms:
 
@@ -90,23 +105,34 @@ Si la librería nativa no está compilada aún, **DemoniTalk Pro** cuenta con un
 
 > Un vistazo al diseño infernal de **DemoniTalk Pro**, la gestión de comandos, el cerebro IA y el **Modo Secreto del Portal Demoníaco** con el avatar de Demoni y el tacógrafo de audio:
 
-<p align="center">
-  <img src="docs/assets/demoni_1.png" width="280" alt="Pantalla Principal" />
-  <img src="docs/assets/demoni_2.png" width="280" alt="Cerebro IA" />
-  <img src="docs/assets/demoni_3.png" width="280" alt="Ajustes del Sistema" />
-  <img src="docs/assets/demoni_4.png" width="280" alt="Guía y Funciones" />
-  <img src="docs/assets/demoni_5.png" width="280" alt="Modo Secreto" />
-  <img src="docs/assets/demoni_6.png" width="280" alt="Tacógrafo de Audio" />
+<p align="center" width="100%">
+  <img src="docs/assets/demoni_1.png" width="40%" alt="Pantalla Principal" />
+  <img src="docs/assets/demoni_2.png" width="40%" alt="Cerebro IA" />
+<p align="center" width="100%">
+  <img src="docs/assets/demoni_3.png" width="40%" alt="Ajustes del Sistema" />
+  <img src="docs/assets/demoni_4.png" width="40%" alt="Guía y Funciones" />
+<p align="center" width="100%">
+  <img src="docs/assets/demoni_5.png" width="40%" alt="Modo Secreto" />
+  <img src="docs/assets/demoni_6.png" width="40%" alt="Tacógrafo de Audio" />
 </p>
 
 ---
 
 ## 🔗 Familia Demoni Apps
 
-* **😈 DemoniTalk:** [https://jaypsmall.github.io/DemoniTalk/](https://jaypsmall.github.io/DemoniTalk/) — Edición estándar.
-* **👑 DemoniTalk Pro:** [https://jaypsmall.github.io/DemoniTalk-Pro/](https://jaypsmall.github.io/DemoniTalk-Pro/) — Edición profesional con doble reconocimiento de voz, accesibilidad y modo IA.
-* **🎨 DemoniDraw:** [https://jaypsmall.github.io/DemoniDraw/](https://jaypsmall.github.io/DemoniDraw/) — Automatización por gestos y figuras preconfiguradas (aplicación actual).
-* **📡 DemoniWifi:** [https://jaypsmall.github.io/DemoniWifi/](https://jaypsmall.github.io/DemoniWifi/) — Utilidades WiFi.
+| Aplicación | Enlace | Descripción |
+| :--- | :--- | :--- |
+| **😈 DemoniTalk** | [GitHub Pages](https://jaypsmall.github.io/DemoniTalk/) | Edición estándar. |
+| **👑 DemoniTalk Pro** *(actual)* | [GitHub Pages](https://jaypsmall.github.io/DemoniTalk-Pro/) | Doble reconocimiento de voz, accesibilidad y modo IA. |
+| **🎨 DemoniDraw** | [GitHub Pages](https://jaypsmall.github.io/DemoniDraw/) | Automatización mediante gestos y figuras preconfiguradas. |
+| **📡 DemoniWifi**  | [GitHub Pages](https://jaypsmall.github.io/DemoniWifi/) | Utilidades y auditoría Wi-Fi. |
 
+---
+
+## 📄 Licencia & Copyright
+
+Copyright © 2026. Todos los derechos reservados. El código fuente de esta aplicación es propiedad privada del desarrollador. Se prohíbe la reproducción, distribución o modificación no autorizada de este software. 
+
+***Desarrollado con 💜 por un desarrollador independiente.*** 
 
 
